@@ -249,7 +249,7 @@ export function PdfToolWorkspace({ tool, onFileProduced }: PdfToolWorkspaceProps
           copied.forEach((p) => merged.addPage(p));
         }
         const outBytes = await merged.save();
-        saveResult(new Blob([new Uint8Array(outBytes)], { type: 'application/pdf' }), 'merged-toolbase.pdf');
+        saveResult(new Blob([new Uint8Array(outBytes)], { type: 'application/pdf' }), 'merged-toolsbase.pdf');
       } else if (tool.engine === 'pdf-split') {
         const file = files[0];
         const bytes = await file.arrayBuffer();

@@ -232,7 +232,7 @@ async function callOpenRouter(
           Authorization: `Bearer ${apiKey}`,
           'Content-Type': 'application/json',
           'HTTP-Referer': referer,
-          'X-Title': 'Tool Base',
+          'X-Title': 'Tools Base',
         },
         body: JSON.stringify({
           model,

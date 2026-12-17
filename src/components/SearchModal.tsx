@@ -55,7 +55,7 @@ export function SearchModal({ open, onClose, onSelectTool }: SearchModalProps) {
                 onClose();
               }
             }}
-            placeholder="Search all 74 Tool Base tools (e.g., Merge PDF, Remove BG, Essay, CSV)..."
+            placeholder={`Search all ${TOOLS.length} Tools Base tools (e.g., Merge PDF, Remove BG, Essay, CSV)...`}
             className="w-full bg-transparent text-sm sm:text-base text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none"
           />
           <button

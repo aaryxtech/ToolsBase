@@ -60,7 +60,7 @@ export function MyFilesDrawer({
                 No processed files yet
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400 max-w-xs mx-auto">
-                Files you convert, compress, or generate with any Tool Base tool will appear here for 60 minutes.
+                Files you convert, compress, or generate with any Tools Base tool will appear here for 60 minutes.
               </p>
             </div>
           ) : (

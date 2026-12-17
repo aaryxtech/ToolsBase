@@ -133,7 +133,7 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
   const [splitZipUrl, setSplitZipUrl] = useState('');
 
   // QR Code
-  const [qrText, setQrText] = useState('https://toolbase.app');
+  const [qrText, setQrText] = useState('https://toolsbase.app');
   const [qrFg, setQrFg] = useState('#0F172A');
   const [qrBg, setQrBg] = useState('#FFFFFF');
   const [qrPngUrl, setQrPngUrl] = useState('');
@@ -171,10 +171,10 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
     } else if (tool.engine === 'file-xml-json') {
       setInputA('<team>\n  <member id="1"><name>Aarav Mehta</name><role>Designer</role></member>\n  <member id="2"><name>Maya Lin</name><role>Engineer</role></member>\n</team>');
     } else if (tool.engine === 'file-markdown-html') {
-      setInputA('# Project Summary\n\nTool Base makes **file conversions** and *daily tasks* effortless.\n\n## Highlights\n- Fast browser processing\n- Zero ads or popups\n- Automatic `1-hour` privacy purge');
+      setInputA('# Project Summary\n\nTools Base makes **file conversions** and *daily tasks* effortless.\n\n## Highlights\n- Fast browser processing\n- Zero ads or popups\n- Automatic `1-hour` privacy purge');
     } else if (tool.engine === 'file-diff-checker') {
-      setInputA('Line 1: Welcome to Tool Base\nLine 2: Free online PDF tools\nLine 3: Files are kept for 24 hours');
-      setInputB('Line 1: Welcome to Tool Base\nLine 2: Free online PDF, Image & AI tools\nLine 3: Files are deleted after 1 hour');
+      setInputA('Line 1: Welcome to Tools Base\nLine 2: Free online PDF tools\nLine 3: Files are kept for 24 hours');
+      setInputB('Line 1: Welcome to Tools Base\nLine 2: Free online PDF, Image & AI tools\nLine 3: Files are deleted after 1 hour');
     } else {
       setInputA('');
       setInputB('');
@@ -184,7 +184,7 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
   // Live QR code generation
   useEffect(() => {
     if (tool.engine !== 'file-qr-code') return;
-    const text = qrText.trim() || 'https://toolbase.app';
+    const text = qrText.trim() || 'https://toolsbase.app';
     QRCode.toDataURL(text, {
       width: 360,
       margin: 2,
@@ -405,8 +405,8 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
               onClick={async () => {
                 if (!qrPngUrl) return;
                 const blob = await fetch(qrPngUrl).then((r) => r.blob());
-                onFileProduced(blob, 'toolbase-qrcode.png');
-                triggerDownload(qrPngUrl, 'toolbase-qrcode.png');
+                onFileProduced(blob, 'toolsbase-qrcode.png');
+                triggerDownload(qrPngUrl, 'toolsbase-qrcode.png');
               }}
               className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#0D9488] hover:bg-[#0F766E] text-white text-sm font-semibold rounded-xl"
             >
@@ -415,7 +415,7 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
             </button>
             <button
               type="button"
-              onClick={() => downloadText(qrSvg, 'toolbase-qrcode.svg', 'image/svg+xml')}
+              onClick={() => downloadText(qrSvg, 'toolsbase-qrcode.svg', 'image/svg+xml')}
               className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-semibold rounded-xl"
             >
               <Download className="w-4 h-4" />
@@ -447,8 +447,8 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
       }
       const blob = await zip.generateAsync({ type: 'blob' });
       const url = URL.createObjectURL(blob);
-      onFileProduced(blob, 'toolbase-archive.zip');
-      triggerDownload(url, 'toolbase-archive.zip');
+      onFileProduced(blob, 'toolsbase-archive.zip');
+      triggerDownload(url, 'toolsbase-archive.zip');
     };
 
     return (
@@ -807,7 +807,7 @@ export function FileToolWorkspace({ tool, onFileProduced }: FileToolWorkspacePro
           .join('');
         const xlsHtml = `<html><head><meta charset="utf-8"></head><body><table>${tableRows}</table></body></html>`;
         setOutput(xlsHtml);
-        downloadText(xlsHtml, 'converted-toolbase.xls', 'application/vnd.ms-excel');
+        downloadText(xlsHtml, 'converted-toolsbase.xls', 'application/vnd.ms-excel');
       } else if (tool.engine === 'file-xml-json') {
         const doc = new DOMParser().parseFromString(inputA, 'application/xml');
         if (doc.querySelector('parsererror')) throw new Error('Invalid XML syntax.');

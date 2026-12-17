@@ -631,7 +631,7 @@ export function HomePage({
               <div className="h-[268px] rounded-xl bg-[#DCEBFF] dark:bg-[#192842] pt-6 px-5 overflow-hidden flex items-end justify-center">
                 <div className="w-full h-full bg-white rounded-t-xl shadow-sm p-3.5 flex flex-col">
                   <div className="flex items-center justify-between text-[8px] text-slate-400 pb-2 border-b border-slate-100">
-                    <span className="font-bold text-slate-700">Tool Base Edit PDF</span>
+                    <span className="font-bold text-slate-700">Tools Base Edit PDF</span>
                     <span className="text-slate-400">Text · Sign · Stamp</span>
                   </div>
                   <div className="mt-3 flex gap-2.5 flex-1">

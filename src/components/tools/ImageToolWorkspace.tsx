@@ -135,7 +135,7 @@ export function ImageToolWorkspace({ tool, onFileProduced }: ImageToolWorkspaceP
   const [rotation, setRotation] = useState(0);
 
   // Watermark
-  const [wmText, setWmText] = useState('© Tool Base');
+  const [wmText, setWmText] = useState('© Tools Base');
   const [wmOpacity, setWmOpacity] = useState(0.5);
   const [wmSize, setWmSize] = useState(36);
   const [wmColor, setWmColor] = useState('#FFFFFF');

@@ -49,11 +49,11 @@ export function Footer({
           <div className="md:col-span-4 space-y-5">
             <button type="button" onClick={onGoHome} className="text-left">
               <span className="font-display text-[26px] font-extrabold tracking-tight text-[#1E2330] dark:text-white">
-                Tool <span className="text-[#FF6B00]">Base</span>
+                Tools <span className="text-[#FF6B00]">Base</span>
               </span>
             </button>
             <p className="text-[14.5px] text-[#666E7C] dark:text-slate-400 leading-relaxed max-w-sm">
-              Tool Base provides free online conversion, pdf, and other handy tools to help you solve problems of all types. All files both processed and unprocessed are deleted after 1 hour
+              Tools Base provides free online conversion, pdf, and other handy tools to help you solve problems of all types. All files both processed and unprocessed are deleted after 1 hour
             </p>
           </div>
 
@@ -188,12 +188,12 @@ export function Footer({
               </span>
             </div>
             <span className="text-[13.5px] text-[#666E7C] dark:text-slate-400">
-              Tool Base is an <span className="text-[#FF6B00] font-medium">Aaryx AI</span> Company
+              Tools Base is an <span className="text-[#FF6B00] font-medium">Aaryx AI</span> Company
             </span>
           </div>
 
           <p className="text-[13.5px] text-[#666E7C] dark:text-slate-400 text-center sm:text-right">
-            @ 2026 Tool Base. All rights reserved
+            @ 2026 Tools Base. All rights reserved
           </p>
         </div>
       </div>

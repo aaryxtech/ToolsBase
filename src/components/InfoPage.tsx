@@ -28,7 +28,7 @@ export function InfoPage({ pageId, onGoHome }: InfoPageProps) {
                 Privacy Policy
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Your privacy is fundamental to Tool Base. We built our entire PDF, Image, Video, ZIP, and File conversion suite to run directly inside your web browser whenever possible—meaning your documents never leave your computer.
+                Your privacy is fundamental to Tools Base. We built our entire PDF, Image, Video, ZIP, and File conversion suite to run directly inside your web browser whenever possible—meaning your documents never leave your computer.
               </p>
               <div className="space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                 <h2 className="font-display text-lg font-bold text-[#1E2330] dark:text-white">
@@ -41,7 +41,7 @@ export function InfoPage({ pageId, onGoHome }: InfoPageProps) {
                   Zero Ads &amp; Zero Tracking Networks
                 </h2>
                 <p>
-                  This edition of Tool Base operates completely ad-free. We do not embed third-party ad networks, retargeting pixels, or intrusive popups.
+                  This edition of Tools Base operates completely ad-free. We do not embed third-party ad networks, retargeting pixels, or intrusive popups.
                 </p>
               </div>
             </>
@@ -53,14 +53,14 @@ export function InfoPage({ pageId, onGoHome }: InfoPageProps) {
                 Terms of Service
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Tool Base provides free online document, image, video, AI writing, and data conversion tools for personal, educational, and commercial workflows without requiring registration.
+                Tools Base provides free online document, image, video, AI writing, and data conversion tools for personal, educational, and commercial workflows without requiring registration.
               </p>
               <div className="space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                 <h2 className="font-display text-lg font-bold text-[#1E2330] dark:text-white">
                   Ownership of Your Content
                 </h2>
                 <p>
-                  You retain 100% ownership and copyright over every file you upload, convert, or generate using Tool Base tools.
+                  You retain 100% ownership and copyright over every file you upload, convert, or generate using Tools Base tools.
                 </p>
                 <h2 className="font-display text-lg font-bold text-[#1E2330] dark:text-white pt-2">
                   Responsible Use
@@ -75,10 +75,10 @@ export function InfoPage({ pageId, onGoHome }: InfoPageProps) {
           {pageId === 'about' && (
             <>
               <h1 className="font-display text-3xl font-extrabold text-[#1E2330] dark:text-white">
-                About Tool Base
+                About Tools Base
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Tool Base was created with one straightforward mission: make everyday file problems—merging PDFs, removing image backgrounds, trimming videos, splitting CSVs, and polishing writing—fast, simple, and free for everyone.
+                Tools Base was created with one straightforward mission: make everyday file problems—merging PDFs, removing image backgrounds, trimming videos, splitting CSVs, and polishing writing—fast, simple, and free for everyone.
               </p>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                 Every tool on this site is built to run cleanly with zero ads, zero paywalls, and full light and dark mode support.
@@ -89,7 +89,7 @@ export function InfoPage({ pageId, onGoHome }: InfoPageProps) {
           {pageId === 'blog' && (
             <>
               <h1 className="font-display text-3xl font-extrabold text-[#1E2330] dark:text-white">
-                Tool Base Guides &amp; Blog
+                Tools Base Guides &amp; Blog
               </h1>
               <div className="divide-y divide-slate-200 dark:divide-slate-800">
                 {[

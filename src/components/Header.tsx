@@ -36,7 +36,7 @@ export function ToolBaseMark({ className = 'w-11 h-11' }: { className?: string }
     >
       <img
         src="/assets/aistudio/WhatsApp_Image_2026-12-15_at_11.22.42_AM-remove-background_6b5dbb68.png"
-        alt="Tool Base Logo"
+        alt="Tools Base Logo"
         className="w-full h-full object-contain scale-[2.45]"
       />
     </span>
@@ -86,7 +86,7 @@ export function Header({
         ref={navRef}
         className="max-w-[1360px] mx-auto px-3 sm:px-6 lg:px-8 h-[68px] sm:h-[84px] flex items-center justify-between gap-2 sm:gap-6"
       >
-        {/* Left: Tool Base Logo */}
+        {/* Left: Tools Base Logo */}
         <button
           type="button"
           onClick={() => {
@@ -95,12 +95,12 @@ export function Header({
             onGoHome();
           }}
           className="flex items-center gap-2 sm:gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B00] rounded-lg"
-          aria-label="Tool Base Home"
+          aria-label="Tools Base Home"
         >
           <ToolBaseMark className="w-9 h-9 sm:w-11 sm:h-11" />
           <div className="flex flex-col leading-none text-left">
             <span className="font-display text-[19px] sm:text-[23px] font-extrabold tracking-tight text-[#1E2330] dark:text-white">
-              Tool <span className="text-[#FF6B00]">Base</span>
+              Tools <span className="text-[#FF6B00]">Base</span>
             </span>
             <span className="text-[10px] sm:text-[11px] font-medium text-slate-500 dark:text-slate-400 self-end -mt-0.5 tracking-tight">
               by <strong className="font-bold text-slate-700 dark:text-slate-300">Aaryx</strong>
@@ -226,7 +226,7 @@ export function Header({
             type="button"
             onClick={handleShare}
             className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:border-[#FF6B00] hover:text-[#FF6B00] transition-colors shrink-0"
-            aria-label="Share Tool Base"
+            aria-label="Share Tools Base"
             title="Copy page link"
           >
             {sharedCopied ? (
