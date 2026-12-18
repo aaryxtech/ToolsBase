@@ -317,30 +317,6 @@ export function HomePage({
             ))}
           </div>
 
-          {/* FULL-SCALE STATS STRIP */}
-          <div className="mt-10 sm:mt-16 rounded-2xl bg-[#FFF6EC] dark:bg-[#1A1612] px-4 sm:px-14 py-6 sm:py-9">
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8 lg:gap-0 lg:divide-x divide-orange-200/70 dark:divide-slate-700/70">
-              {[
-                { num: '1m', line1: 'Active', line2: 'Users' },
-                { num: '10m', line1: 'Files', line2: 'Converted' },
-                { num: '200+', line1: 'Online', line2: 'Tools' },
-                { num: '500k', line1: 'PDFs', line2: 'Created' },
-              ].map((stat) => (
-                <div
-                  key={stat.num}
-                  className="flex items-center justify-center gap-2.5 sm:gap-5 lg:px-8"
-                >
-                  <span className="font-display text-[28px] sm:text-[48px] xl:text-[52px] font-extrabold text-[#FF6B00] leading-none tabular-nums">
-                    {stat.num}
-                  </span>
-                  <div className="text-left text-[12.5px] sm:text-[16.5px] font-medium text-[#3E4554] dark:text-slate-300 leading-snug">
-                    <span className="block">{stat.line1}</span>
-                    <span className="block">{stat.line2}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 
